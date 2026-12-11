@@ -20,7 +20,7 @@ Go to **[Releases → Latest](../../releases/latest)** and pick the file for you
 - from a terminal: `chmod +x AstroPicsLab-v…-x86_64.AppImage`;
 - or in the file manager: right-click → Properties → "Allow executing file as program".
 
-Each file has a `.sha256` next to it if you want to check the download, for example `sha256sum -c AstroPicsLab-v…-x86_64.AppImage.sha256`.
+To check a download, compare its SHA-256 with the one shown next to the file on the release page, for example with `sha256sum AstroPicsLab-v…-x86_64.AppImage` (Linux) or `Get-FileHash AstroPicsLab_v…_b.zip` (Windows PowerShell).
 
 The release notes of each version are on its release page. The app tells you when a new version is out.
 
@@ -48,6 +48,6 @@ Entra en **[Releases → Latest](../../releases/latest)** y elige el archivo de 
 - desde una terminal: `chmod +x AstroPicsLab-v…-x86_64.AppImage`;
 - o en el gestor de archivos: botón derecho → Propiedades → «Permitir ejecutar el archivo como un programa».
 
-Cada archivo lleva al lado su `.sha256` por si quieres comprobar la descarga, por ejemplo `sha256sum -c AstroPicsLab-v…-x86_64.AppImage.sha256`.
+Para comprobar una descarga, compara su SHA-256 con el que aparece junto al archivo en la página de la release; por ejemplo, con `sha256sum AstroPicsLab-v…-x86_64.AppImage` (Linux) o `Get-FileHash AstroPicsLab_v…_b.zip` (PowerShell en Windows).
 
 Las notas de cada versión están en su página de release. La app te avisa cuando sale una versión nueva.
